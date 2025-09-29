@@ -2,7 +2,7 @@
 How I setup ProxMox on my laptops.
 
 This based on this guide
-https://pve.proxmox.com/wiki/Install_Proxmox_VE_on_Debian_12_Bookworme
+https://pve.proxmox.com/wiki/Install_Proxmox_VE_on_Debian_12_Bookworm
 
 1. Download the latest Debian stable.
 2. At tasksel, (the step in the install where it asks what components you want) enable ssh server and gnome.
