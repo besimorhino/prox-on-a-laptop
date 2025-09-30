@@ -33,3 +33,10 @@ iface vmbr0 inet static
   bridge-stp off
   bridge-fd 0
   metric 800
+```
+
+Other changes:
+Have system power off when laptop lid is closed (there's trigger buttons on my laptop that get hit and cause the system to wake up)
+change /etc/systemd/logind.conf and uncomment and change this line
+`HandleLidSwitch=poweroff`
+
